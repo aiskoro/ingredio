@@ -1,0 +1,296 @@
+.reteta-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 16px 64px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #00d4aa;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap 0.2s;
+}
+
+.back-btn:hover {
+  gap: 10px;
+}
+
+.reteta-article {
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1.5px solid #eef0f4;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+
+.reteta-hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+  padding: 40px 36px 36px;
+}
+
+.reteta-taguri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tag {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.tag.masa {
+  background: rgba(0,212,170,0.15);
+  color: #00d4aa;
+}
+
+.tag.varsta {
+  background: rgba(255,255,255,0.1);
+  color: rgba(255,255,255,0.8);
+}
+
+.tag.timp {
+  background: rgba(255,255,255,0.1);
+  color: rgba(255,255,255,0.8);
+}
+
+.reteta-hero h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  color: white;
+  line-height: 1.2;
+  margin-bottom: 14px;
+  letter-spacing: -0.5px;
+}
+
+.reteta-descriere {
+  color: rgba(255,255,255,0.65);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.reteta-body {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 0;
+}
+
+.reteta-ingrediente-box {
+  padding: 32px 28px;
+  border-right: 1.5px solid #f0f0f0;
+  background: #fafbfc;
+}
+
+.reteta-preparare-box {
+  padding: 32px 28px;
+}
+
+.reteta-ingrediente-box h2,
+.reteta-preparare-box h2 {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #aaa;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.ingrediente-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ingrediente-lista li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.ing-dot {
+  color: #00d4aa;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.ing-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  text-transform: capitalize;
+  flex: 1;
+}
+
+.ing-cantitate {
+  font-size: 0.82rem;
+  color: #aaa;
+  flex-shrink: 0;
+}
+
+.pasi-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.pasi-lista li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.pas-nr {
+  width: 28px;
+  height: 28px;
+  background: #1a1a2e;
+  color: #00d4aa;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 800;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.pas-text {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+.reteta-footer {
+  padding: 24px 36px;
+  border-top: 1.5px solid #f0f0f0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.sursa-btn {
+  font-size: 0.82rem;
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.sursa-btn:hover {
+  color: #00d4aa;
+}
+
+.reteta-loading {
+  text-align: center;
+  padding: 80px 16px;
+  color: #aaa;
+  font-size: 1rem;
+}
+
+@media (max-width: 600px) {
+  .reteta-body {
+    grid-template-columns: 1fr;
+  }
+  .reteta-ingrediente-box {
+    border-right: none;
+    border-bottom: 1.5px solid #f0f0f0;
+  }
+  .reteta-hero h1 {
+    font-size: 1.5rem;
+  }
+  .reteta-hero {
+    padding: 28px 20px 24px;
+  }
+}
+/* SHARE */
+.reteta-footer {
+  padding: 24px 36px;
+  border-top: 1.5px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.share-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.share-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #aaa;
+  font-weight: 700;
+}
+
+.share-btns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.share-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.share-btn.whatsapp {
+  background: #e8f8f0;
+  color: #25D366;
+}
+
+.share-btn.whatsapp:hover {
+  background: #25D366;
+  color: white;
+}
+
+.share-btn.facebook {
+  background: #e8eefb;
+  color: #1877F2;
+}
+
+.share-btn.facebook:hover {
+  background: #1877F2;
+  color: white;
+}
+
+
+.share-btn.link {
+  background: #f0f4f8;
+  color: #555;
+}
+
+.share-btn.link:hover {
+  background: #1a1a2e;
+  color: #00d4aa;
+}
+
+.share-instagram-hint {
+  font-size: 0.78rem;
+  color: #00d4aa;
+  font-weight: 600;
+}
